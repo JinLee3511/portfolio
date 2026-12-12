@@ -80,7 +80,7 @@ export const projects = [
 
 export const skills = [
   { group: "Backend", items: ["Java", "Spring Boot", "Spring Data JPA", "REST APIs", "C#"] },
-  { group: "Data", items: ["PostgreSQL", "MySQL", "IBM DB2", "SQL", "Python", "Pandas"] },
+  { group: "Data", items: ["PostgreSQL", "MySQL", "IBM DB2", "SQL"] },
   { group: "Testing", items: ["JUnit 5", "Mockito", "AssertJ", "Integration tests"] },
   { group: "Shop floor", items: ["RFID", "Barcode scanners", "Android", "PLC integration"] },
 ];
