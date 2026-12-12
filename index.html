@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Jin Lee · Software Engineer</title>
+  <meta name="description" content="Jin Lee, backend software engineer. Production tracking systems and backend projects in Java and Spring Boot." />
+  <link rel="stylesheet" href="styles.css" />
+  <script type="importmap">
+    { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js" } }
+  </script>
+</head>
+<body>
+  <header class="bar">
+    <a class="bar-name" href="#top">~/jin-lee</a>
+    <nav data-nav></nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-text">
+        <p class="prompt">$ whoami</p>
+        <h1 data-name></h1>
+        <p class="label" data-role></p>
+        <p class="tagline" data-tagline></p>
+        <div class="links" data-links></div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head">
+          <span>lot-tracker</span>
+          <span class="live"><i></i>live</span>
+        </div>
+        <canvas id="scene" aria-label="Animation: tires on a conveyor pass an RFID scanner, are logged with their lot number, and stacked"></canvas>
+        <ol class="log" data-log aria-label="Scan log"></ol>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <h2 class="section-head"><span>01</span>about</h2>
+      <div class="about" data-about></div>
+    </section>
+
+    <section id="experience" class="section">
+      <h2 class="section-head"><span>02</span>experience</h2>
+      <div class="rows" data-experience></div>
+    </section>
+
+    <section id="projects" class="section">
+      <h2 class="section-head"><span>03</span>projects</h2>
+      <div class="rows" data-projects></div>
+    </section>
+
+    <section id="skills" class="section">
+      <h2 class="section-head"><span>04</span>skills</h2>
+      <div class="skills" data-skills></div>
+    </section>
+
+    <section id="education" class="section">
+      <h2 class="section-head"><span>05</span>education</h2>
+      <div class="rows" data-education></div>
+    </section>
+
+    <section id="contact" class="section">
+      <h2 class="section-head"><span>06</span>contact</h2>
+      <p class="contact-line">Best reached on LinkedIn. Code lives on GitHub.</p>
+      <div class="links" data-links></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>© <span data-year></span> <span data-name></span></span>
+    <span>HTML · CSS · three.js</span>
+  </footer>
+
+  <script type="module" src="main.js"></script>
+  <script type="module" src="scene.js"></script>
+</body>
+</html>
